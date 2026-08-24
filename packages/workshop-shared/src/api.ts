@@ -1193,8 +1193,9 @@ export const SUGGESTED_MODELS: Record<
     },
   },
   "anthropic": {
-    // TODO: Include Fable -- but we need an admin option to disable it, since many orgs don't
-    //   allow it for ZDR reasons. It's sort of overkill for building gadgets anyway.
+    // Fable requires 30-day data retention (not available under ZDR), which is fine for this
+    // single-user deployment. Upstream may eventually gate it behind an admin option.
+    "claude-fable-5": {name: "Claude Fable 5", contextWindow: 1000000},
     "claude-opus-5": {name: "Claude Opus 5", contextWindow: 1000000},
     "claude-sonnet-5": {name: "Claude Sonnet 5", contextWindow: 1000000},
     "claude-haiku-4-5": {name: "Claude Haiku 4.5", contextWindow: 200000},
