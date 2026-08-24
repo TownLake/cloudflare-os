@@ -1,0 +1,19 @@
+packages/workshop-shared/src/api.ts
+  s_fa476b39d13e7b::t_c991db48314534 1196-1198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "690fb9c02fc6b44abc8a14418700899a6063d2e5",
+  "prompts": {},
+  "sessions": {
+    "s_fa476b39d13e7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1f1d6b04-6a5d-42bb-a392-13e3ac2b1f19",
+        "model": "unknown"
+      },
+      "human_author": "Sam Rhea <srhea@cloudflare.com>"
+    }
+  }
+}
